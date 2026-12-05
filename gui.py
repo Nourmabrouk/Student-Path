@@ -1,14 +1,4 @@
-"""
-MEMBER 5 - GUI DEVELOPER  (Tkinter)
 
-Screens (tabs):
-  1. Student Profile        - registration + interests + skills / courses / projects done
-  2. Career Selection       - recommended careers + free choice of any career
-  3. Learning Roadmap       - progress, skill gap, ordered steps, visual diagram
-  4. Courses & Projects     - courses and suggested projects for the roadmap
-
-Run:  python gui.py
-"""
 import tkinter as tk
 from tkinter import ttk, messagebox
 
