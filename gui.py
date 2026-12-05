@@ -42,16 +42,14 @@ class MultiList(ttk.LabelFrame):
     def clear(self):
         self.lb.selection_clear(0, "end")
 
-
-# ======================================================================
 class App(tk.Tk):
     def __init__(self, bridge, catalog):
         super().__init__()
         self.bridge = bridge
         self.catalog = catalog
         self.career_names = {pretty(c): c for c in catalog["careers"]}
-        self.students = {}        # registered students  {name_atom: dict}
-        self.student = None       # student used for the last recommendation
+        self.students = {}       
+        self.student = None      
 
         self.title("Personalized Learning Roadmap  -  Prolog + Tkinter")
         self.geometry("1120x780")
